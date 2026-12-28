@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120d19">
+  <meta name="description" content="A trust-aware AI security team that investigates threats together.">
+  <title>CyberShield · AI Security Network</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/app.css?v=18">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="CyberShield overview">
+        <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 27 7v8c0 7-4.6 11.8-11 14C9.6 26.8 5 22 5 15V7l11-4Z"/><path d="m11.5 16 3 3 6-7"/></svg></span>
+        <span class="brand-copy"><strong>CYBER<span>SHIELD</span></strong><small>AGENT NETWORK</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav id="navigation" class="navigation" aria-label="Main navigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="network-card"><span class="live-dot"></span><div><strong>Network online</strong><small id="side-status">Agents ready</small></div><span class="signal-icon">⌁</span></div>
+        <button class="user-card" id="login-button">
+          <span class="user-avatar">A</span><span class="user-copy"><strong id="user-name">Guest workspace</strong><small id="user-role">Member account</small></span><span class="user-menu">···</span>
+        </button>
+        <button class="collapse-button" id="collapse-button" aria-label="Collapse sidebar"><span>‹</span><span class="collapse-label">Collapse sidebar</span></button>
+      </div>
+    </aside>
+    <div class="app-main">
+      <header class="topbar">
+        <button class="mobile-menu icon-button" id="mobile-menu" aria-label="Open navigation">☰</button>
+        <div class="crumb"><span>CyberShield</span><span class="crumb-slash">/</span><strong id="page-crumb">Overview</strong></div>
+        <div class="top-actions">
+          <div class="network-pill"><span class="live-dot"></span><span id="top-status">Network healthy</span></div>
+          <button class="icon-button notification-button" id="notifications-button" aria-label="Recent notifications"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span class="notification-dot"></span></button>
+          <button class="top-profile" id="top-login-button" aria-label="Open user profile"><span class="user-avatar">A</span><span id="top-profile-name" class="top-profile-name">Guest</span></button>
+          <button class="button button-primary button-compact" data-page="investigations"><span>＋</span> New investigation</button>
+        </div>
+        <div class="notification-popover hidden" id="notification-popover"></div>
+      </header>
+      <main id="main-content" tabindex="-1"></main>
+      <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+      <div id="modal-root"></div>
+    </div>
+  </div>
+  <script src="/static/app.js?v=17" defer></script>
+</body>
+</html>
